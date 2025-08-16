@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Parallax com 3 Imagens</title>
+<style>
+/* Remove margens padrão e define fonte */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* Estilo comum para todas as seções parallax */
+.parallax {
+    height: 400px; /* altura fixa para efeito */
+    background-attachment: fixed; /* efeito parallax */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Cada imagem diferente */
+#parallax1 {
+    background-image: url('https://picsum.photos/id/1015/1200/800');
+}
+
+#parallax2 {
+    background-image: url('https://picsum.photos/id/1024/1200/800');
+}
+
+#parallax3 {
+    background-image: url('https://picsum.photos/id/1039/1200/800');
+}
+
+/* Conteúdo entre as imagens */
+.conteudo {
+    height: 200px;
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 80px 20px;
+    font-size: 24px;
+    color: #333;
+}
+</style>
+</head>
+<body>
+
+<div id="parallax1" class="parallax"></div>
+
+<div class="conteudo">
+    <p>Conteúdo entre as imagens - seção 1</p>
+</div>
+
+<div id="parallax2" class="parallax"></div>
+
+<div class="conteudo">
+    <p>Conteúdo entre as imagens - seção 2</p>
+</div>
+
+<div id="parallax3" class="parallax"></div>
+
+<div class="conteudo">
+    <p>Conteúdo final</p>
+</div>
+
+</body>
+</html>
